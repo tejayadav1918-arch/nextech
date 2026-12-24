@@ -1,25 +1,78 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#FFFDF8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <!--seo-->
+
+    <!-- Company Favicon -->
+    <link rel="icon" type="image/jpeg" href="/src/data/logotab.jpeg" />
+
+    <!-- SEO -->
     <title>NEXTECH GEN | Data Infrastructure and Cloud Solutions</title>
-    <meta name="description" content="Database management, cloud data processing, storage, analytics and migration services from NEXTECH GEN ECOM PVT LTD, Chennai." />
-    <!--/seo-->
+    <meta
+      name="description"
+      content="Database management, cloud data processing, storage, analytics and migration services from NEXTECH GEN ECOM PVT LTD, Chennai."
+    />
+
     <style>
-      #boot{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;background:#FFFDF8;color:#334155;font:700 15px system-ui,sans-serif;letter-spacing:.06em}
-      #boot i{display:block;width:54px;height:12px;border-radius:50%;background:#2DD4BF;animation:boot 1s ease-in-out infinite}
-      #boot i:nth-child(2){background:#FFDAB9;animation-delay:.15s}
-      #boot i:nth-child(3){background:#E9D5FF;animation-delay:.3s}
-      @keyframes boot{50%{transform:translateY(-6px)}}
-      @media (prefers-reduced-motion:reduce){#boot i{animation:none}}
+      #boot {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 14px;
+        background: #FFFDF8;
+        color: #334155;
+        font: 700 15px system-ui, sans-serif;
+        letter-spacing: .06em;
+      }
+
+      #boot i {
+        display: block;
+        width: 54px;
+        height: 12px;
+        border-radius: 50%;
+        background: #2DD4BF;
+        animation: boot 1s ease-in-out infinite;
+      }
+
+      #boot i:nth-child(2) {
+        background: #FFDAB9;
+        animation-delay: .15s;
+      }
+
+      #boot i:nth-child(3) {
+        background: #E9D5FF;
+        animation-delay: .3s;
+      }
+
+      @keyframes boot {
+        50% {
+          transform: translateY(-6px);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #boot i {
+          animation: none;
+        }
+      }
     </style>
   </head>
+
   <body>
-    <div id="root"><div id="boot" role="status"><i></i><i></i><i></i><span>NEXTECH GEN</span></div></div>
+    <div id="root">
+      <div id="boot" role="status">
+        <i></i>
+        <i></i>
+        <i></i>
+        <span>NEXTECH GEN</span>
+      </div>
+    </div>
+
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
