@@ -1,0 +1,15 @@
+@keyframes drift { 50% { transform: translateY(-14px) rotate(4deg); } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes flow { to { stroke-dashoffset: -40; } }
+
+.drift { animation: drift 9s ease-in-out infinite; }
+.marquee-track { display: flex; width: max-content; animation: marquee 40s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.flow { stroke-dasharray: 8 12; animation: flow 1.6s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .drift, .marquee-track, .flow { animation: none; }
+  .marquee-track { width: auto; flex-wrap: wrap; }
+  .marquee-copy { display: none !important; }
+}

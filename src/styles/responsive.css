@@ -1,0 +1,4 @@
+/* Layout breakpoints live in Tailwind utilities. Only device-capability rules belong here. */
+@media (hover: none) {
+  .tilt { transform: none !important; }
+}
