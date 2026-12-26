@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nextechgen.com/sitemap.xml
+Sitemap: https://nextechgenecompvtltd.com/sitemap.xml
